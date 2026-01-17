@@ -1,0 +1,497 @@
+/* Шрифты из локальных файлов */
+/* Эти правила определяют кастомные шрифты, загружаемые локально для использования в стилях */
+@font-face {
+    font-family: 'Space Grotesk';
+    src: url('fonts/SpaceGrotesk-Regular.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Space Grotesk';
+    src: url('fonts/SpaceGrotesk-Bold.ttf') format('truetype');
+    font-weight: bold;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'IBM Plex Sans';
+    src: url('fonts/IBMPlexSans-Regular.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'IBM Plex Sans';
+    src: url('fonts/IBMPlexSans-Bold.ttf') format('truetype');
+    font-weight: bold;
+    font-style: normal;
+}
+
+/* Основные стили */
+/* Эти правила устанавливают базовые стили для всего документа */
+body {
+    font-family: 'IBM Plex Sans', sans-serif; /* Основной шрифт для текста */
+    margin: 0;
+    padding: 0;
+    background-color: #f8f9fa; /* Светло-серый фон */
+    color: #343a40; /* Темно-серый цвет текста */
+}
+
+header {
+    position: fixed; /* Фиксированная шапка вверху страницы */
+    top: 0;
+    width: 100%;
+    background-color: #fff; /* Белый фон шапки */
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); /* Легкая тень для шапки */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1% 2%; /* Внутренние отступы шапки (в процентах для responsivity) */
+    z-index: 1000; /* Высокий z-index для наложения поверх других элементов */
+}
+
+/* Стили для логотипа и контейнера логотипа */
+.logo-container {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    color: inherit;
+    white-space: nowrap; /* Запрещаем перенос строки в логотипе */
+}
+
+.logo-img {
+    width: 40px; /* Размер квадратного изображения логотипа */
+    height: 40px;
+    margin-right: 1%; /* Отступ между изображением и текстом логотипа */
+}
+
+.logo {
+    font-family: 'Space Grotesk', sans-serif; /* Шрифт для текста логотипа */
+    font-size: 1.5rem; /* Размер текста логотипа (в rem для responsivity) */
+    font-weight: bold;
+    color: #007bff; /* Синий цвет текста логотипа */
+}
+
+/* Стили для центральной навигации */
+.center-nav {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.center-nav a {
+    margin: 0 2%; /* Отступы между ссылками навигации */
+    text-decoration: none;
+    color: #007bff; /* Цвет ссылок (синий, как логотип) */
+    font-weight: bold;
+    position: relative;
+    padding-bottom: 0.5%; /* Нижний отступ для подчеркивания */
+    transition: color 0.3s ease; /* Анимация изменения цвета */
+}
+
+.center-nav a:hover {
+    color: #007bff; /* Цвет при наведении (без изменения) */
+}
+
+.center-nav a::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background-color: #007bff; /* Цвет подчеркивания */
+    transition: width 0.3s ease; /* Анимация появления подчеркивания */
+}
+
+.center-nav a:hover::after {
+    width: 100%; /* Полоска появляется слева направо при наведении */
+}
+
+/* Стили для контейнера кнопки контактов */
+.contact-container {
+    display: flex;
+    align-items: center;
+}
+
+/* Стили для кнопки "Связаться с нами" */
+.contact-btn {
+    background-color: #007bff; /* Синий фон кнопки */
+    color: #fff !important; /* Белый цвет текста */
+    padding: 3% 6%; /* Внутренние отступы кнопки */
+    border-radius: 20px; /* Закругленные края */
+    text-decoration: none;
+    font-weight: bold;
+    white-space: nowrap; /* Запрещаем перенос строки */
+    margin-left: -45%; /* Сдвиг кнопки влево для предотвращения выхода за края */
+}
+
+.contact-btn:hover {
+    background-color: #0056b3; /* Темнее синий при наведении */
+}
+
+main {
+    margin-top: 80px; /* Отступ под фиксированную шапку */
+    padding: 2%; /* Внутренние отступы основного контента */
+}
+
+section {
+    margin-bottom: 5%; /* Отступ между секциями */
+}
+
+h1, h2 {
+    color: #007bff; /* Синий цвет для заголовков h1 и h2 */
+    font-family: 'Space Grotesk', sans-serif; /* Шрифт для заголовков */
+    font-size: 2rem; /* Размер заголовков */
+}
+
+h3 {
+    color: #6c757d; /* Серый цвет для h3 (например, "Полный цикл решений") */
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 2rem; /* Размер h3 */
+}
+
+#about {
+    text-align: center; /* Центрирование текста в секции "О компании" */
+}
+
+#about p {
+    max-width: 60%; /* Максимальная ширина параграфа для компактности */
+    margin: 0 auto; /* Центрирование параграфа */
+}
+
+#services {
+    text-align: center; /* Центрирование текста в секции "Услуги" */
+}
+
+#services h2 {
+    color: #007bff; /* Синий цвет для h2 в услугах */
+    font-size: 2rem; /* Размер h2 */
+    margin-bottom: 0.33%; /* Отступ снизу */
+}
+
+#services h3 {
+    font-size: 2rem; /* Размер h3 */
+    margin: 0.33% 0; /* Отступы сверху и снизу */
+}
+
+#services .subtitle {
+    color: #6c757d; /* Серый цвет подзаголовка */
+    font-size: 1.2rem; /* Размер подзаголовка */
+    margin-bottom: 1.005%; /* Отступ снизу */
+}
+
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(20%, 1fr)); /* Колонки для сетки услуг */ /* Изменяйте minmax для корректировки ширины квадратов (размера по горизонтали) */
+    gap: 2%; /* Расстояние между элементами сетки */ /* Изменяйте gap для корректировки расстояния между квадратами */
+}
+
+.service-box {
+    background-color: #fff; /* Белый фон квадрата услуг */
+    border-radius: 8px; /* Закругленные углы */
+    padding: 7%; /* Внутренние отступы */ /* Изменяйте padding для корректировки внутреннего отступа (размера квадратов по вертикали и горизонтали) */
+    text-align: center;
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 0.5s ease, transform 0.5s ease; /* Анимация появления */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Тень */
+}
+
+.service-box.visible {
+    opacity: 1;
+    transform: translateY(0); /* Состояние после анимации */
+}
+
+.mini-logo {
+    width: 50px;
+    height: 50px;
+    margin-bottom: 1%; /* Отступ под мини-логотипом */
+}
+
+.service-box h4 {
+    font-weight: bold;
+    color: #000; /* Черный цвет для h4 в услугах */
+    margin: 1% 0; /* Отступы для h4 */
+}
+
+.service-box p {
+    color: #6c757d; /* Серый цвет текста в услугах */
+    font-size: 0.9rem; /* Размер текста */
+}
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(15%, 1fr)); /* Колонки для статистики */
+    gap: 2%; /* Расстояние между статистикой */
+    margin-top: 3%; /* Отступ сверху для статистики */
+}
+
+.stat-box {
+    border: 1px solid #dee2e6; /* Тонкая серая рамка */
+    border-radius: 8px; /* Закругленные углы */
+    padding: 5%; /* Внутренние отступы */
+    text-align: center;
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 0.5s ease, transform 0.5s ease; /* Анимация */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Тень */
+}
+
+.stat-box.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.stat-number {
+    font-size: 1.8rem; /* Размер числа в статистике */
+    font-weight: bold;
+    color: #0060e6; /* Цвет числа */
+}
+
+.stat-text {
+    font-size: 1rem; /* Размер текста в статистике */
+    color: #6c757d; /* Серый цвет */
+}
+
+.product {
+    display: flex;
+    align-items: center;
+    margin-bottom: 3%; /* Отступ снизу для продукта */
+    opacity: 0;
+    transform: translateY(50px);
+    transition: opacity 0.5s ease, transform 0.5s ease; /* Анимация продукта */
+    padding: 3% 2%; /* Внутренние отступы */
+    border-radius: 8px; /* Закругленные углы */
+    background-color: #dee2e6; /* Фон продукта */
+}
+
+.product.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.product .image {
+    flex: 1;
+    opacity: 0;
+    transition: opacity 0.5s ease; /* Анимация изображения */
+    
+}
+
+.product.visible .image {
+    opacity: 1;
+    transition-delay: 0.3s;
+}
+
+.product .description {
+    flex: 1;
+    padding: 2%; /* Отступы в описании */
+    opacity: 0;
+    transition: opacity 0.5s ease; /* Анимация описания */
+}
+
+.product.visible .description {
+    opacity: 1;
+    transition-delay: 0.6s;
+}
+
+.product img {
+    height: 100%; /* Унификация размера изображений (заполняет контейнер) */
+    width: 100%;
+    object-fit: cover; /* Сохранение пропорций с обрезкой */
+    border-radius: 8px; /* Закругленные углы изображения */
+}
+
+.product.reverse {
+    flex-direction: row-reverse; /* Зеркальное расположение */
+}
+
+.product h2 {
+    margin: 0; /* Убираем отступы от h2 */
+}
+
+.product h2 a {
+    text-decoration: none;
+    color: inherit; /* Наследует цвет */
+    position: relative;
+    display: inline-block;
+}
+
+.product h2 a:hover {
+    color: inherit;
+}
+
+.product h2 a::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background-color: #007bff;
+    transition: width 0.3s ease;
+}
+
+.product h2 a:hover::after {
+    width: 100%;
+}
+
+.specs {
+    list-style: none;
+    padding: 0; /* Убираем отступы списка */
+}
+
+.specs li {
+    margin-bottom: 1%; /* Отступ снизу для элементов списка */
+    color: #6c757d; /* Цвет текста списка */
+}
+
+.specs li::before {
+    content: '✓ '; /* Иконка перед элементом */
+    color: #007bff;
+}
+
+.components-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(15%, 1fr)); /* Сетка для комплектующих */
+    gap: 2%; /* Расстояние между комплектующими */
+}
+
+.component-box {
+    background-color: #fff;
+    border: 1px solid #dee2e6;
+    border-radius: 8px;
+    padding: 2%; /* Отступы в комплектующих */
+    text-align: center;
+    font-weight: bold;
+}
+
+footer {
+    background-color: #343a40; /* Темный фон футера */
+    color: #fff; /* Белый текст */
+    padding: 2%; /* Отступы футера */
+    text-align: center; /* Центрирование текста */
+}
+
+footer a {
+    color: #007bff; /* Цвет ссылок в футере */
+    text-decoration: none;
+}
+
+ /* ... (previous CSS content remains the same) */
+
+.naplavka-box {
+    background-color: #fff; /* Белый фон */
+    border-radius: 8px; /* Закругленные углы */
+    padding: 3%; /* Установлено 3% */ /* Изменяйте padding для корректировки внутреннего отступа (размера квадратов по вертикали и горизонтали) */
+    text-align: center;
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 0.5s ease, transform 0.5s ease;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Небольшая тень */
+}
+
+.naplavka-box.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.naplavka-box .mini-logo {
+    width: 50px;
+    height: 50px;
+    margin-bottom: 1%; /* В процентах */
+}
+
+.naplavka-box h4 {
+    color: #007bff; /* Синий цвет текста в naplavka-box */
+    font-size: 0.9rem;
+    margin: 0;
+}
+
+#products-info {
+    text-align: center;
+}
+
+#products-info p {
+    max-width: 60%;
+    margin: 0 auto 1% auto; /* Изменяйте margin-bottom для корректировки расстояния от текста до квадратов снизу (после текста перед квадратами) */
+}
+
+#products-info .services-grid {
+    margin-top: 1%; /* Изменяйте margin-top для корректировки расстояния от текста выше до квадратов */
+    margin-bottom: 1%; /* Изменяйте margin-bottom для корректировки расстояния от квадратов до текста ниже */
+}
+
+@media (max-width: 768px) {
+    .product {
+        flex-direction: column;
+    }
+    .product.reverse {
+        flex-direction: column;
+    }
+    .center-nav {
+        justify-content: flex-start; /* На мобильных выравниваем */
+    }
+    .contact-container {
+        margin-left: auto;
+    }
+    #about p {
+        max-width: 100%; /* Для мобильных */
+    }
+    .stats-grid {
+        grid-template-columns: repeat(auto-fit, minmax(40%, 1fr)); /* Адаптация */
+    }
+    .services-grid {
+        grid-template-columns: repeat(auto-fit, minmax(80%, 1fr)); /* Адаптация */
+    }
+}
+
+/* ... (previous CSS content remains the same) */
+
+.info-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); /* Две колонки для двух боксов рядом */ /* Изменяйте grid-template-columns для корректировки количества колонок или ширины боксов */
+    gap: 2%; /* Расстояние между боксами */ /* Изменяйте gap для корректировки расстояния между боксами */
+    margin-bottom: 7%; /* Отступ снизу от сетки боксов до следующего текста */ /* Изменяйте margin-bottom для корректировки расстояния от боксов до текста ниже */
+}
+
+.info-box {
+    background-color: #fff; /* Белый фон бокса */
+    border-radius: 8px; /* Закругленные края */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Легкая тень */
+    padding: 2% 0%; /* Формат: сверху/снизу 2%, слева/справа 0.5% (уменьшает боковые расстояния) */ /* Изменяйте padding для корректировки размера боксов и внутреннего пространства */
+    text-align: center; /* Центрирование текста внутри бокса */
+}
+
+
+.info-box p {
+    margin: 0; /* Убираем отступы от параграфа внутри бокса */ /* Изменяйте margin для корректировки расстояния от текста до краев бокса */
+}
+
+.info-grid-comp {
+    display: grid;
+    grid-template-columns: repeat(1, 1fr); /* Две колонки для двух боксов рядом */ /* Изменяйте grid-template-columns для корректировки количества колонок или ширины боксов */
+    gap: 2%; /* Расстояние между боксами */ /* Изменяйте gap для корректировки расстояния между боксами */
+    margin-bottom: 2%; /* Отступ снизу от сетки боксов до следующего текста */ /* Изменяйте margin-bottom для корректировки расстояния от боксов до текста ниже */
+}
+
+.info-box-comp {
+    background-color: #fff; /* Белый фон бокса */
+    border-radius: 8px; /* Закругленные края */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Легкая тень */
+    padding: 2% 0%; /* Формат: сверху/снизу 2%, слева/справа 0.5% (уменьшает боковые расстояния) */ /* Изменяйте padding для корректировки размера боксов и внутреннего пространства */
+    text-align: center; /* Центрирование текста внутри бокса */
+}
+
+
+.info-box-comp p {
+    margin: 0; /* Убираем отступы от параграфа внутри бокса */ /* Изменяйте margin для корректировки расстояния от текста до краев бокса */
+}
+
+.subtitle-gray {
+    color: #6c757d; /* Серый цвет подзаголовка */
+    font-size: 1.2rem; /* Размер подзаголовка */
+    margin-bottom: 1.005%; /* Отступ снизу */
+}

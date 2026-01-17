@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Комплектующие - МИП ИТЦ Сварочные Технологии</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <a href="index.html" class="logo-container">
+            <img src="images/logo-placeholder.png" alt="Logo" class="logo-img"> <!-- Квадратное изображение, замените src на ваше -->
+            <div class="logo">МИП ИТЦ Сварочные Технологии</div>
+        </a>
+        <div class="center-nav">
+            <a href="index.html">Главная</a>
+            <a href="products.html">Наша продукция</a>
+            <a href="components.html">Комплектующие</a>
+        </div>
+        <div class="contact-container">
+            <a href="#contacts" class="contact-btn">Связаться с нами</a>
+        </div>
+    </header>
+    <main>
+        <section id="products-info">
+            <h1>Комплектующие</h1>
+            <div class="info-grid-comp">
+                <div class="info-box-comp">
+                    <p class="subtitle-gray">Ниже представлены комплектующие собственного производства, применяемые при сборке автоматизированных установок. Все элементы разрабатываются с учетом промышленных требований к надежности, ресурсу и интеграции в действующие производственные линии. Конфигурация оборудования может быть адаптирована под техническое задание заказчика — по функционалу, габаритам, применяемым технологиям и условиям эксплуатации. Отдельные узлы и модули поставляются как в составе установок, так и автономно, что позволяет заказчику самостоятельно модернизировать существующее оборудование и поэтапно внедрять автоматизацию без остановки производства.</p>
+                </div>
+            </div>
+            <p>
+        </section>
+
+        <!-- Блок с комплектующим 1 -->
+        <section class="product">
+            <div class="image">
+                <img src="images-components/component1.jpg" alt="Комплектующее 1">
+            </div>
+            <div class="description">
+                <h2>Сварочная горелка</h2>
+                <p>Описание комплектующего 1. Пример текста с характеристиками.</p>
+                <ul class="specs">
+                    <li>Характеристика 1</li>
+                    <li>Характеристика 2</li>
+                    <li>Характеристика 3</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Блок с комплектующим 2 (зеркальный) -->
+        <section class="product reverse">
+            <div class="image">
+                <img src="images-components/component2.jpg" alt="Комплектующее 2">
+            </div>
+            <div class="description">
+                <h2>Подающий механизм</h2>
+                <p>Описание комплектующего 2. Пример текста с характеристиками.</p>
+                <ul class="specs">
+                    <li>Характеристика 1</li>
+                    <li>Характеристика 2</li>
+                    <li>Характеристика 3</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Блок с комплектующим 3 -->
+        <section class="product">
+            <div class="image">
+                <img src="images-components/component3.jpg" alt="Комплектующее 3">
+            </div>
+            <div class="description">
+                <h2>Блок управления</h2>
+                <p>Описание комплектующего 3. Пример текста с характеристиками.</p>
+                <ul class="specs">
+                    <li>Характеристика 1</li>
+                    <li>Характеристика 2</li>
+                    <li>Характеристика 3</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Блок с комплектующим 4 (зеркальный) -->
+        <section class="product reverse">
+            <div class="image">
+                <img src="images-components/component4.jpg" alt="Комплектующее 4">
+            </div>
+            <div class="description">
+                <h2>Философская система</h2>
+                <p>Описание комплектующего 4. Пример текста с характеристиками.</p>
+                <ul class="specs">
+                    <li>Характеристика 1</li>
+                    <li>Характеристика 2</li>
+                    <li>Характеристика 3</li>
+                </ul>
+            </div>
+        </section>
+    </main>
+    <footer id="contacts">
+        <h2>Контакты</h2>
+        <p>Центральный офис: ул. Промышленная, 12, стр. 4, Москва, Россия, 123456</p>
+        <p>Телефон: +7 (495) 123-45-67 | +7 (800) 987-65-43</p>
+        <p>Email: <a href="mailto:info@techweld.ru">info@techweld.ru</a> | <a href="mailto:sales@techweld.ru">sales@techweld.ru</a></p>
+        <p>Режим работы: Пн-Пт 9:00-18:00, Сб-Вс: Выходной</p>
+    </footer>
+    <script src="js/script.js"></script>
+    <script>
+        // Smooth scroll для кнопки "Связаться с нами"
+        document.querySelector('.contact-btn').addEventListener('click', function(e) {
+            e.preventDefault();
+            document.querySelector('#contacts').scrollIntoView({ behavior: 'smooth' });
+        });
+    </script>
+</body>
+</html>

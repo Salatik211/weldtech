@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Наша продукция - МИП ИТЦ Сварочные Технологии</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <a href="index.html" class="logo-container">
+            <img src="images/logo-placeholder.png" alt="Logo" class="logo-img"> <!-- Квадратное изображение, замените src на ваше -->
+            <div class="logo">МИП ИТЦ Сварочные Технологии</div>
+        </a>
+        <div class="center-nav">
+            <a href="index.html">Главная</a>
+            <a href="products.html">Наша продукция</a>
+            <a href="components.html">Комплектующие</a>
+        </div>
+        <div class="contact-container">
+            <a href="#contacts" class="contact-btn">Связаться с нами</a>
+        </div>
+    </header>
+    <main>
+        <section id="products-info">
+            <h1>Наша продукция</h1>
+
+            <div class="info-grid">
+                <div class="info-box">
+                    <p class="subtitle-gray">Помимо полного цикла разработки и производства автоматизированных установок для сварки и наплавки, МИП ИТЦ «Сварочные Технологии» выполняет промышленные работы по восстановлению и упрочнению деталей с применением современных наплавочных технологий.</p>
+                </div>
+                
+                <div class="info-box">
+                    <p class="subtitle-gray">Ниже представлены типовые примеры изделий, с которыми мы уже работали. При этом мы готовы рассмотреть Вашу конструкторскую документацию, проработать технологию наплавки и организовать серийное или единичное производство под требования Вашего предприятия.</p>
+                </div>
+            </div>
+
+            <h1>В производственной практике используются:</h1>
+
+            <div class="services-grid">
+                <div class="naplavka-box">
+                    <img src="images/logo-flux.png" alt="Logo Flux" class="mini-logo">
+                    <h4>Наплавка под слоем флюса</h4>
+                </div>
+                <div class="naplavka-box">
+                    <img src="images/logo-gas.png" alt="Logo Gas" class="mini-logo">
+                    <h4>Наплавка в среде защитных газов</h4>
+                </div>
+                <div class="naplavka-box">
+                    <img src="images/logo-plasma.png" alt="Logo Plasma" class="mini-logo">
+                    <h4>Плазменно-порошковая наплавка</h4>
+                </div>
+            </div>
+        </section>
+
+        <!-- Блок с изделием 1 -->
+        <section class="product">
+            <div class="image">
+                <img src="images-product/product1.jpg" alt="Изделие 1">
+            </div>
+            <div class="description">
+                <h2>Восстановление вала</h2>
+                <p>Описание изделия 1. Пример текста с характеристиками.</p>
+                <ul class="specs">
+                    <li>Характеристика 1</li>
+                    <li>Характеристика 2</li>
+                    <li>Характеристика 3</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Блок с изделием 2 (зеркальный) -->
+        <section class="product reverse">
+            <div class="image">
+                <img src="images-product/product2.jpg" alt="Изделие 2">
+            </div>
+            <div class="description">
+                <h2>Упрочнение шестерни</h2>
+                <p>Описание изделия 2. Пример текста с характеристиками.</p>
+                <ul class="specs">
+                    <li>Характеристика 1</li>
+                    <li>Характеристика 2</li>
+                    <li>Характеристика 3</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Блок с изделием 3 -->
+        <section class="product">
+            <div class="image">
+                <img src="images-product/product3.jpg" alt="Изделие 3">
+            </div>
+            <div class="description">
+                <h2>Наплавка корпуса</h2>
+                <p>Описание изделия 3. Пример текста с характеристиками.</p>
+                <ul class="specs">
+                    <li>Характеристика 1</li>
+                    <li>Характеристика 2</li>
+                    <li>Характеристика 3</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Блок с изделием 4 (зеркальный) -->
+        <section class="product reverse">
+            <div class="image">
+                <img src="images-product/product4.jpg" alt="Изделие 4">
+            </div>
+            <div class="description">
+                <h2>Восстановление подшипника</h2>
+                <p>Описание изделия 4. Пример текста с характеристиками.</p>
+                <ul class="specs">
+                    <li>Характеристика 1</li>
+                    <li>Характеристика 2</li>
+                    <li>Характеристика 3</li>
+                </ul>
+            </div>
+        </section>
+    </main>
+    <footer id="contacts">
+        <h2>Контакты</h2>
+        <p>Центральный офис: ул. Промышленная, 12, стр. 4, Москва, Россия, 123456</p>
+        <p>Телефон: +7 (495) 123-45-67 | +7 (800) 987-65-43</p>
+        <p>Email: <a href="mailto:info@techweld.ru">info@techweld.ru</a> | <a href="mailto:sales@techweld.ru">sales@techweld.ru</a></p>
+        <p>Режим работы: Пн-Пт 9:00-18:00, Сб-Вс: Выходной</p>
+    </footer>
+    <script src="js/script.js"></script>
+    <script>
+        // Smooth scroll для кнопки "Связаться с нами"
+        document.querySelector('.contact-btn').addEventListener('click', function(e) {
+            e.preventDefault();
+            document.querySelector('#contacts').scrollIntoView({ behavior: 'smooth' });
+        });
+    </script>
+</body>
+</html>

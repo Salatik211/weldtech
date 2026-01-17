@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>МИП ИТЦ Сварочные Технологии</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <a href="index.html" class="logo-container">
+            <img src="images/logo-placeholder.png" alt="Logo" class="logo-img"> <!-- Квадратное изображение, замените src на ваше -->
+            <div class="logo">МИП ИТЦ Сварочные Технологии</div>
+        </a>
+        <div class="center-nav">
+            <a href="index.html">Главная</a>
+            <a href="products.html">Наша продукция</a>
+            <a href="components.html">Комплектующие</a>
+        </div>
+        <div class="contact-container">
+            <a href="#contacts" class="contact-btn">Связаться с нами</a>
+        </div>
+    </header>
+    <main>
+        <section id="about">
+            <h1>О компании</h1>
+            <p class="subtitle-gray">МИП ИТЦ «Сварочные Технологии» — инженерно-производственная компания полного цикла, специализирующаяся на разработке, производстве, поставке и сервисном сопровождении автоматизированных установок для сварки и наплавки.</p>
+
+            <div class="stats-grid">
+                <div class="stat-box">
+                    <div class="stat-number">25+</div>
+                    <div class="stat-text">лет в индустрии</div>
+                </div>
+                <div class="stat-box">
+                    <div class="stat-number">300+</div>
+                    <div class="stat-text">проектов</div>
+                </div>
+                <div class="stat-box">
+                    <div class="stat-number">100+</div>
+                    <div class="stat-text">партнеров</div>
+                </div>
+                <div class="stat-box">
+                    <div class="stat-number">70+</div>
+                    <div class="stat-text">Технологических карт</div>
+                </div>
+            </div>
+        </section>
+
+        <section id="services">
+            <h2>Полный цикл решений</h2>
+            <p class="subtitle">От разработки концепции до внедрения и последующего обслуживания</p>
+
+            <div class="services-grid">
+                <div class="service-box">
+                    <img src="images/service-logo1.png" alt="Mini Logo 1" class="mini-logo"> <!-- Разные логотипы -->
+                    <h4>Разработка оборудования</h4>
+                    <p>Проектирование и создание индивидуального оборудования для сварки<br>наплавки под задачи клиента</p>
+                </div>
+                <div class="service-box">
+                    <img src="images/service-logo2.png" alt="Mini Logo 2" class="mini-logo">
+                    <h4>Производство</h4>
+                    <p>Серийное и единичное производство сварочных установок и комплектующих</p>
+                </div>
+                <div class="service-box">
+                    <img src="images/service-logo3.png" alt="Mini Logo 3" class="mini-logo">
+                    <h4>Сервис и ремонт</h4>
+                    <p>Техническое обслуживание, диагностика и ремонт сварочного оборудования</p>
+                </div>
+                <div class="service-box">
+                    <img src="images/service-logo4.png" alt="Mini Logo 4" class="mini-logo">
+                    <h4>Автоматизация</h4>
+                    <p>Внедрение автоматизированных сварочных комплексов и роботизированных систем</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Блок с установкой 1 -->
+        <section class="product">
+            <div class="image">
+                <img src="images/clad-x5.jpg" alt="CLAD-X5">
+            </div>
+            <div class="description">
+                <h2><a href="pages/clad-x5.html">УНК-125</a></h2>
+                <p>Роботизированный комплекс для сложной наплавки криволинейных поверхностей. Обеспечивает высокую точность позиционирования и минимальное тепловложение.</p>
+                <ul class="specs">
+                    <li>Рабочая зона: R2000 mm</li>
+                    <li>Точность позиционирования: ±0.05 mm</li>
+                    <li>Количество осей: 6 + 2 внешние оси</li>
+                    <li>Пропускная способность наплавки: до 8 кг/ч</li>
+                    <li>Интеграция с CAD/CAM системами</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Блок с установкой 2 (зеркальный) -->
+        <section class="product reverse">
+            <div class="image">
+                <img src="images/arc-3000.jpg" alt="ARC-3000">
+            </div>
+            <div class="description">
+                <h2><a href="pages/arc-3000.html">ARC-3000</a></h2>
+                <p>Универсальная наплавочная установка для восстановления тел вращения. Оснащена системой автоматического слежения за швом и интуитивным интерфейсом.</p>
+                <ul class="specs">
+                    <li>Диаметр наплавки: 50-1200 mm</li>
+                    <li>Сварочный ток: 600A (ПВ 100%)</li>
+                    <li>Вес установки: 450 кг</li>
+                    <li>Максимальная длина детали: 3000 mm</li>
+                    <li>Метод наплавки: под флюсом / в защитных газах</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Добавьте новые блоки здесь, чередуя class="product" и class="product reverse" -->
+    </main>
+    <footer id="contacts">
+        <h2>Контакты</h2>
+        <p>Центральный офис: ул. Промышленная, 12, стр. 4, Москва, Россия, 123456</p>
+        <p>Телефон: +7 (495) 123-45-67 | +7 (800) 987-65-43</p>
+        <p>Email: <a href="mailto:info@techweld.ru">info@techweld.ru</a> | <a href="mailto:sales@techweld.ru">sales@techweld.ru</a></p>
+        <p>Режим работы: Пн-Пт 9:00-18:00, Сб-Вс: Выходной</p>
+    </footer>
+    <script src="js/script.js"></script>
+    <script>
+        // Smooth scroll для кнопки "Связаться с нами" на главной
+        document.querySelector('.contact-btn').addEventListener('click', function(e) {
+            if (window.location.pathname.endsWith('index.html') || window.location.pathname === '/') {
+                e.preventDefault();
+                document.querySelector('#contacts').scrollIntoView({ behavior: 'smooth' });
+            }
+            // На других страницах ссылка ведет на contacts.html (измените href в других файлах на contacts.html)
+        });
+    </script>
+</body>
+</html>
