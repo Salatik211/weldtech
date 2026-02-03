@@ -2,7 +2,7 @@
 <html lang="ru">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Обеспечивает responsive дизайн: масштаб по ширине устройства, начальный зум 1.0. -->
     <title>Комплектующие - МИП ИТЦ Сварочные Технологии</title>
     <link rel="stylesheet" href="css/style.css">
 </head>
@@ -23,13 +23,34 @@
     </header>
     <main>
         <section id="products-info">
-            <h1>Комплектующие</h1>
-            <div class="info-grid-comp">
-                <div class="info-box-comp">
-                    <p class="subtitle-gray">Ниже представлены комплектующие собственного производства, применяемые при сборке автоматизированных установок. Все элементы разрабатываются с учетом промышленных требований к надежности, ресурсу и интеграции в действующие производственные линии. Конфигурация оборудования может быть адаптирована под техническое задание заказчика — по функционалу, габаритам, применяемым технологиям и условиям эксплуатации. Отдельные узлы и модули поставляются как в составе установок, так и автономно, что позволяет заказчику самостоятельно модернизировать существующее оборудование и поэтапно внедрять автоматизацию без остановки производства.</p>
+            <div class="components-section">
+                <div class="components-left">
+                    <h2 class="company-title-three">Комплектующие</h2>
+                    <div class="text-container-components">
+                        <p class="subtitle-gray">Ниже представлены комплектующие собственного производства, применяемые при сборке автоматизированных установок.</p>
+                    </div>
+
+                    <a href="#" class="service-btn-catprod ozna-btn">Ознакомиться</a>
+                </div>
+
+                <div class="components-right">
+                    <div class="components-row left-align">
+                        <div class="components-box">
+                            <p class="subtitle-gray">Все элементы разрабатываются с учетом промышленных требований к надежности и ресурсу</p>
+                        </div>
+                    </div>
+                    <div class="components-row center-align">
+                        <div class="components-box">
+                            <p class="subtitle-gray">Конфигурация оборудования может быть адаптирована под техническое задание заказчика</p>
+                        </div>
+                    </div>
+                    <div class="components-row right-align">
+                        <div class="components-box">
+                            <p class="subtitle-gray">Отдельные узлы и модули поставляются как в составе установок, так и автономно.</p>
+                        </div>
+                    </div>
                 </div>
             </div>
-            <p>
         </section>
 
         <!-- Блок с комплектующим 1 -->
@@ -96,16 +117,17 @@
             </div>
         </section>
     </main>
+
+
     <footer id="contacts">
         <h2>Контакты</h2>
-        <p>Центральный офис: ул. Промышленная, 12, стр. 4, Москва, Россия, 123456</p>
-        <p>Телефон: +7 (495) 123-45-67 | +7 (800) 987-65-43</p>
-        <p>Email: <a href="mailto:info@techweld.ru">info@techweld.ru</a> | <a href="mailto:sales@techweld.ru">sales@techweld.ru</a></p>
-        <p>Режим работы: Пн-Пт 9:00-18:00, Сб-Вс: Выходной</p>
+        <p>Центральный офис: ул. Набережная Тухачевского дом 12 офис 104, Омск, Россия, 644099</p>
+        <p>Телефон: +7 (933) 303-83-38 | +7 (913) 627-00-50</p>
+        <p>Email: <a href="mailto:sibmk@mail.ru">sibmk@mail.ru</a> 
+        <p>Режим работы: Пн-Пт 8:00-17:00, Сб-Вс: Выходной</p>
     </footer>
     <script src="js/script.js"></script>
     <script>
-        // Smooth scroll для кнопки "Связаться с нами"
         document.querySelector('.contact-btn').addEventListener('click', function(e) {
             e.preventDefault();
             document.querySelector('#contacts').scrollIntoView({ behavior: 'smooth' });
